@@ -1,10 +1,10 @@
 cask "caffeine-modes" do
-  version "1.2.1"
-  sha256 "cdd730c0180e667d57fa01eebd979432f9756f9d14f7adda0d95f7ca3ad3a342"
+  version "1.2.3"
+  sha256 "086fe0917b8c1d6eeb8d5caf53695408075a788dd77d4bd0a3270fed35056bec"
 
   url "https://github.com/andreasnlarsen/caffeine-modes/releases/download/v#{version}/Caffeine-Modes-#{version}.dmg"
   name "Caffeine Modes"
-  desc "Work, Night and Travel modes for Amphetamine"
+  desc "Keep your Mac awake with Work, Night and Travel modes"
   homepage "https://github.com/andreasnlarsen/caffeine-modes"
 
   livecheck do
@@ -21,8 +21,9 @@ cask "caffeine-modes" do
   zap trash: "~/Library/Preferences/com.andreaslar.caffeinemodes.plist"
 
   caveats <<~EOS
-    Caffeine Modes controls Amphetamine 5.3.2 or later, which is installed
-    from the Mac App Store:
+    Work uses macOS directly. For protected Night and Travel, use
+    Amphetamine 5.3.2 from the Mac App Store and its matching Power Protect
+    helper if Setup requests it.
       https://apps.apple.com/app/amphetamine/id937984704
     Open Amphetamine once, then open Caffeine Modes and follow Settings > Setup.
 
